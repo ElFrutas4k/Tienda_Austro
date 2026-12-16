@@ -1,0 +1,83 @@
+---
+// src/components/Footer.astro
+const anio = new Date().getFullYear();
+---
+
+<footer class="austro-footer">
+  <div class="austro-footer__inner">
+    <p class="austro-footer__info">
+      <span class="austro-footer__dot" aria-hidden="true"></span>
+      Precios en dólares · IVA 15 % incluido · Envíos dentro de Cuenca
+    </p>
+    <p class="austro-footer__credits">
+      &copy; {anio} <span class="austro-footer__brand">Tienda Austro</span> · Proyecto académico de Diseño Web · ITSP Sudamericano
+    </p>
+  </div>
+</footer>
+
+<style is:global>
+  .austro-footer {
+    width: 100%;
+    margin-top: 40px;
+    background-color: var(--tarjeta, #ffffff);
+    border-top: 1px solid rgba(46, 42, 38, 0.08);
+    box-shadow: 0 -4px 14px rgba(46, 42, 38, 0.05);
+  }
+
+  .austro-footer__inner {
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 20px 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 6px;
+  }
+
+  .austro-footer__info {
+    margin: 0;
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: var(--principal, #a9442a);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  .austro-footer__dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 999px;
+    background-color: var(--paja, #f3e4cc);
+    border: 2px solid var(--principal, #a9442a);
+    flex-shrink: 0;
+  }
+
+  .austro-footer__credits {
+    margin: 0;
+    font-size: 0.85rem;
+    color: var(--suave, #5c4e44);
+  }
+
+  .austro-footer__brand {
+    color: var(--principal, #a9442a);
+    font-weight: 700;
+  }
+
+  @media (max-width: 560px) {
+    .austro-footer__inner {
+      padding: 16px;
+    }
+
+    .austro-footer__info {
+      font-size: 0.84rem;
+    }
+
+    .austro-footer__credits {
+      font-size: 0.78rem;
+    }
+  }
+</style>
